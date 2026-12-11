@@ -51,7 +51,8 @@ inline const char *gateReason(BuildGate gate) {
 inline bool targetDevice(uint32_t vendor, uint32_t product) {
     // Qualcomm WCN7850 and WCN6855 USB Bluetooth controllers.
     return (vendor == 0x0489 && (product == 0xe10a || product == 0xe0c8 ||
-                                 product == 0xe0d0 || product == 0xe0e2)) ||
+                                 product == 0xe0d0 || product == 0xe0e1 ||
+                                 product == 0xe0e2)) ||
            (vendor == 0x04ca && product == 0x3a26) ||
            (vendor == 0x0cf3 && product == 0xe600) ||
            (vendor == 0x13d3 && (product == 0x3566 || product == 0x3567));
